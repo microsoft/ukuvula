@@ -14,7 +14,7 @@ noisereduce==3.0.3
 
 # WhisperX and related
 whisperx==3.7.2
-transformers==5.0.0
+transformers==5.5.0
 faster-whisper==1.2.1
 ctranslate2==4.6.3
 
